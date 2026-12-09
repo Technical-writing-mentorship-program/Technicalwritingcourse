@@ -182,3 +182,8 @@ content-structure:
   label: Content Structure
   permalink: /content-structure
   description: Content Structure tag description
+
+minimalism:
+  label: Minimalism
+  permalink: /minimalism
+  description: Minimalism tag description
